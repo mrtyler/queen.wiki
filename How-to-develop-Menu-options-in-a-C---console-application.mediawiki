@@ -1,0 +1,257 @@
+#<h1>New payment_type</h1>
+
+<% form_tag :action => 'create' do %>
+  <%= render :partial => 'form' %>
+  <%= submit_tag "Create" %>
+<% end %>
+
+<%= link_to 'Back', :action => 'list' %>
+#
+www.x.com/pages/
+www.x.com/pages/subpage
+www.x.com/pages/?x=1
+www.x.com/pages/?x=1&y=1
+www.x.com/pages/?x=1#2# 
+#www.x.com/pages/
+www.x.com/pages/subpage
+www.x.com/pages/?x=1
+www.x.com/pages/?x=1&y=1
+www.x.com/pages/?x=1#2#
+// declare and initialize variables
+ 
+loop(...)
+{
+// is max less than input at current position? 
+    // assign max to input's value at position
+    // write / format new max message    
+    // write / format positions occur at message
+ 
+    // is input at pos equal to max ?
+    // write out positions
+}# 
+[PostTitle	Median and Percentiles using Java script PostUrl	PostURL ExampleURL	 PastieURL	 Notes	The code in this page is copyright by Dan Diebolt and may not be used without including my phone number (734-985-0721) and email address (dandiebolt@yahoo.com) in the footer of where you may want to use it. Content	var url1 = "http://www.javascriptstats.com/downloads/javascriptStats-1.0.1.js"; var promise1 = $.getScript(url1);  var cdbid = "you child dbid"; var fid = "your child field id";  var promise2 = $.get(cdbid,{   act: "API_GenResultsTable",   query: "{3.EX." + kRid + "}",   clist: fid });  $.when(promise1,promise2).then(function(){   var data = _.chain(qdb_data).flatten().value();   var mean = jsStats.mean(data);   var median = jsStats.median(data);   var mode = jsStats.mode(data);   var min = jsStats.min(data);   var max = jsStats.max(data);   var range = jsStats.range(data);   var sum = jsStats.sum(data);   var sumOfSquares = jsStats.sum(data);   var variance = jsStats.sum(data);   var stddev = jsStats.sum(data); });  QuickBase Related?   Created on Dec. 20, 2013 at  6:27 AM (CST). Owned by Diebolt, Dan.](http://programmersheaven.com/categories/offtopic)
+![نصائح عامة](https://fbcdn-sphotos-e-a.akamaihd.net/hphotos-ak-xpa1/v/t1.0-9/12219367_1038398039654733_2555186676334695697_n.jpg?oh=52ead66a7b2612c8553a13586a363c9c&oe=56FA603E&__gda__=1458554964_2b3dccfd311d0381b5312b2f173857c8)
+**!doctype html
+html
+head
+meta charset="utf-8"
+title GreetingsJN /title
+script type="text/javascript"
+var who1=prompt("what is your name?");
+var who2=prompt("what is your name?");
+function Greet (who1, who2) {
+alert ("Greetings " + who1 + who2);
+}
+/script
+/head
+body
+script type="text/javascript"
+Greet (who1 , who2)
+/script
+/body
+/html**
+_
+مالي اراها
+مالي أراها لاتردُ سلامي ؟
+هل حرّمت عند اللقاء كلامي !
+او ذاك طبعُ الجيدِ يبدينَ الجفاء
+وفؤادهنَّ من الصبابةِ دامي
+(حمزة شحاته)
+ أضيف بتاريخ: 16-Nov-2014  أضيف بواسطة: معانق الجرحّ  الزيارات: 4442 زيارة
+صعود الجبال
+ومن يتهيب صعود الجال
+يعش أبد الدهر بين الحفر
+(أبو القاسم الشابي)
+ أضيف بتاريخ: 10-Oct-2008 أضيف بواسطة: ابن حجر الغامدي الزيارات: 13401 زيارة
+فارسل حكيماً
+
+إذا كنت في حاجة مرسلا
+فأرسل حكيما ولا توصه
+وإن ناصح منك يوما دنا
+فلا تنأ عنه ولا تعصه
+(الشافعي)
+ أضيف بتاريخ: 10-Oct-2008 أضيف بواسطة: ابن حجر الغامدي الزيارات: 4560 زيارة
+ٌإقتباس
+إنها لا تختفي !
+إنها تقضي الليالي دائما ً في معطفي
+دائما ً تحضنُ في الظلمةِ قلبي 
+هذه الشمس لكي لاتنطفي
+(أحمد مطر)
+ أضيف بتاريخ: 01-Oct-2008 أضيف بواسطة: سلطان المعيي الزيارات: 3716 زيارة
+خراف
+نزعم أننا بشر
+لكننا خراف!
+ليس تماماً.. إنما
+في ظاهر الأوصاف
+نُقاد مثلها؟ نعم
+نُذعن مثلها؟ نعم
+نُذبح مثلها؟ نعم
+تلك طبيعة الغنم
+لكنْ.. يظل بيننا وبينها اختلاف
+نحن بلا أردِية
+وهي طوال عمرها ترفل بالأصواف!
+(احمد مطر)
+ أضيف بتاريخ: 08-Sep-2008 أضيف بواسطة: فيصل الزيارات: 3017 زيارة
+حديث الموسم
+ما لي أراكَ موَزَّعاً يا خافقي
+بينَ الأُلى ... أتشُوقُكَ الأصفادُ !؟
+فيُجيبُ : إني قد فُتِنْتُ بنجمةٍ
+حَلَّتْ هنا وسماؤُها بغدادُ !
+طَلَعَ الشروقُ من الغروبِ لأجلِها
+والصيفُ حَرْثٌ والشتاءُ حصادُ !
+والناسُ سَهْواً ما جَنوا إلاّ دمي
+أَكْرِمْ بِهم , قد أحسنوا وأجادوا!
+(سامي العامري)
+ أضيف بتاريخ: 04-Sep-2008 أضيف بواسطة: سامي العامري الزيارات: 2552 زيارة
+في الدنيا
+أُف على الدُّنيا وأسبابُها 
+فإنها للحُزن مخلوقه
+همومُها ما تنقضي ساعةً
+عن ملِكٍ فيها وعن سُوقَه
+(الإمام علي بن أبي طالب)
+ أضيف بتاريخ: 30-Aug-2008  أضيف بواسطة: العابرة  الزيارات: 3657 زيارة
+في صيانة اللسان
+فلا تكثرنَّ القول في غير وقتهِ
+وأدمن على الصمتِ المُزينِ للعقلِ
+يموتُ مِن عثرةٍ بلسانهِ 
+وليسَ يموتُ المرءُ مِن عثرة الرِجلِ
+و لا تكُ مبثاثاً لقولكَ مغشياً
+فستجلب البغضاء مِن زلة النعلِ
+(علي بن أبي طالب)
+_
+`$dimensions = "ga:landingpagePath";
+$metrics = "ga:sessions";
+$filters = "ga:landingpagePath=~^/biz"; 
+$sort = "-ga:sessions";`
+>  Hi, 
+: Does anyone know how to get the directory path that an OpenDialog or SaveDialog box will open to (assuming an unspecified InitialDir)? 
+: 
+: It can be extracted from the Filename property once the dialog has been executed, but I want to find the directory path that it will be opening to before my app executes it.
+: 
+: ie. I have a box that displays the last directory that a file was opened from or saved to (the user's working dir). It's all well and good after a dialog execution but I want to be able to put something in there when the application form is Created (without forcing the InitialDir to some hardcoded directory).
+: 
+: Thanks
+: 
+: 
+The current directory can be retrieved using the GetCurrentDirectory() function (see help files for more info).
+As for storing the dialog's directory, I suggest you use a TIniFile key or a TRegistry key to store the working directory in. Here is a code based on the TIniFile to help you get started.
+[code]
+procedure Form1.FormCreate(Sender: TObject);
+var
+IniFile: TIniFile;
+begin
+IniFile := TIniFile.Create('MyApp.ini');
+with IniFile do try 
+OpenDialog1.InitialDir := ReadString('Paths', 'WorkDir', 
+ExtractFilePath(Application.ExeName));
+// Get the InitialDir from the IniFile or set it to the application dir
+finally
+IniFile.Free;
+end;
+end;
+
+procedure Form1.FormDestroy(Sender: TObject);
+var
+IniFile: TIniFile;
+begin
+IniFile := TIniFile.Create('MyApp.ini');
+with IniFile do try 
+if OpenDialog1.Filename <> '' then
+WriteString('Paths', 'WorkDir', ExtractFilePath(OpenDialog1.Filename));
+// Write the file path to the inifile for next time, but only if the opendialog was executed.
+finally
+IniFile.Free;
+end;
+end;
+[/code]
+The initial directory is hardcoded into the program, but after the program has run and the opendialog's directory has changed the new directory is recorded. The second time the program runs, the initialdir is set to the stored directory.
+ Flag  Quote ·  Vote Down  Vote Up · Share on Facebook
+ MRGoodMRGood Posts: 15Member
+ November 2002
+: : Hi, 
+: : Does anyone know how to get the directory path that an OpenDialog or SaveDialog box will open to (assuming an unspecified InitialDir)? 
+: : 
+: : It can be extracted from the Filename property once the dialog has been executed, but I want to find the directory path that it will be opening to before my app executes it.
+: : 
+: : ie. I have a box that displays the last directory that a file was opened from or saved to (the user's working dir). It's all well and good after a dialog execution but I want to be able to put something in there when the application form is Created (without forcing the InitialDir to some hardcoded directory).
+: : 
+: : Thanks
+: : 
+: : 
+: The current directory can be retrieved using the GetCurrentDirectory() function (see help files for more info).
+: As for storing the dialog's directory, I suggest you use a TIniFile key or a TRegistry key to store the working directory in. Here is a code based on the TIniFile to help you get started.
+: [code]
+: procedure Form1.FormCreate(Sender: TObject);
+: var
+: IniFile: TIniFile;
+: begin
+: IniFile := TIniFile.Create('MyApp.ini');
+: with IniFile do try 
+: OpenDialog1.InitialDir := ReadString('Paths', 'WorkDir', 
+: ExtractFilePath(Application.ExeName));
+: // Get the InitialDir from the IniFile or set it to the application dir
+: finally
+: IniFile.Free;
+: end;
+: end;
+: 
+: procedure Form1.FormDestroy(Sender: TObject);
+: var
+: IniFile: TIniFile;
+: begin
+: IniFile := TIniFile.Create('MyApp.ini');
+: with IniFile do try 
+: if OpenDialog1.Filename <> '' then
+: WriteString('Paths', 'WorkDir', ExtractFilePath(OpenDialog1.Filename));
+: // Write the file path to the inifile for next time, but only if the opendialog was executed.
+: finally
+: IniFile.Free;
+: end;
+: end;
+: [/code]
+: The initial directory is hardcoded into the program, but after the program has run and the opendialog's directory has changed the new directory is recorded. The second time the program runs, the initialdir is set to the stored directory.
+:+1: 
+I'm already using a config file for initialization so adding the dir to it would be easy and should be good enough. 
+I'm using GetDir to get the home path of the program. The problem with GetDir and GetCurrentDirectory is that they return the path of the exe (until a dialog box is actually executed). The dialog box execution defaults to the last directory that a file was opened from or saved to (which is often a different directory than the homepath) and it is THIS directory that I want to extract. It doesn't appear to be saved in the dialog properties or in the registry. I have no idea where it could be keeping it.
+Anyway, thanks for the suggestion.
+***
+
+We are pleased to announce the release of Aspose.Pdf for .NET 10.8.0. The more you do with our API, the more you wonder how you have done without it. Likewise in every release, the intent has always been to build and present a release which is more powerful and robust as compared to its earlier release versions. In this release, we have made enhancements and improvements at architecture level and as a result, you get an optimized performance when creating as well as manipulating existing PDF files. We have made changes at architecture level and as a result, a more stable release of Aspose.Pdf for .NET has become available. Our customers have created stunning applications with vibrant set of features and all these features can be accomplished with few set lines. Not like other third party API’s where you have to write huge code snippet to even accomplish smaller features, this API has been Astounding because you can accomplish vast variety of features with couple of code lines. Please get change to download and try using latest release of Aspose.Pdf for .NET and start creating applications which can surprise your customers with vast variety of features. This release enhanced several important features, such as PDF to PDFA1B, PDF to APS, PDF to HTML conversion improved, HTML file with SVG image, PDF to PDFA conversion, Improved XML to PDF conversion, PCL to PDF conversion, manipulating existing PDF files, Text wrapping, trimming PDF page & several others. The list of important new and improved features are given below
+
+• PDF to PDFA1B: compliance failure
+• Incorectly converting international characters from text file
+• Footnote does not reflect as expected when document expand to second page
+• Inline image rendering issues
+• FootNote does not render correctly when using LineSpacing
+• Linespacing issue with multiple TextFragments containing hyperlinks
+• TextReplace moves page contents
+• PDF to APS : text is converted incorrectly(weird chars appear in result APS).
+• FloatingBox ignores the margin setting of TextFragment with IsInlineParagrapsh property set to true
+• PDF to HTML results incorrect output
+• PDF to HTML - Text is overlapped in Header section
+• Text wrapping in FreeTextAnnotation
+• Image to PDF - Evaluation watermark appears when setting IsBlackWhite as True
+• Auto font size of form field is not being honored after Aspose.PDF API fill
+• To replace attachments in PDF file
+• TOC split while using the heading property IsInNewPage
+• Linespacing issue of first line with IsInlineParagraph property
+• HTML to PDF: HTML file with SVG image throws exception
+• HTML to PDF: HTML containing svg
+• PDF to DOCX - Images are flipped in resultant files
+• PDF to PDFA preflight verification failed
+• Repeating Header row of table has left Alignment, instead of Center
+• Table issue in FloatingBox
+• EPUB to PDF: PDF page is trimmed
+• Doc to PDF and then PDF to Image does not show Chinese Text
+• Form Fill: Fields associated with drop down are not appearing
+• XML to PDF: Tab stop issue
+• PDF to HTML: square characters are rendered in resultant HTML
+• PDF to HTML conversion takes too much time
+• Exception when trying to convert XFA to Standard format
+• PDF to HTML: results encoding issue
+• XPS to PDF throws exception while using Aspose.Pdf for .NET net4.0 dll
+• PCL to PDF conversion: Text postion
+• HTML to PDF: Checkboxes are not visible
+Other most recent bug fixes are also included in this release.
+
+
